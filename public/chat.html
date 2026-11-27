@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Chat with StudyBuddy</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body class="chat-page">
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">✦</span>
+      StudyBuddy
+    </a>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="chat.html" class="active">Chatbot</a>
+      <a href="about.html">About</a>
+    </nav>
+
+    <a href="index.html" class="nav-cta">Home <span>↗</span></a>
+  </header>
+
+  <main class="chat-layout">
+    <aside class="chat-sidebar">
+      <div class="sidebar-top">
+        <span class="sidebar-label">YOUR STUDY SPACE</span>
+
+        <button id="new-chat" class="new-chat-btn">
+          <span>＋</span> New chat
+        </button>
+      </div>
+
+      <div class="sidebar-info">
+        <div class="sidebar-info-icon">✦</div>
+        <h3>Learn something<br />new today.</h3>
+        <p>Ask questions, explore concepts, and understand things at your own pace.</p>
+      </div>
+
+      <div class="sidebar-bottom">
+        <div class="sidebar-status">
+          <span class="status-dot"></span>
+          <span>AI tutor ready</span>
+        </div>
+        <p>Powered by Google Gemini</p>
+      </div>
+    </aside>
+
+    <section class="chat-main">
+      <div class="chat-topbar">
+        <div>
+          <div class="chat-title">
+            <span class="avatar">✦</span>
+            <div>
+              <h1>StudyBuddy AI</h1>
+              <p><span class="status-dot"></span> Your friendly study tutor</p>
+            </div>
+          </div>
+        </div>
+
+        <button id="clear-chat" class="clear-chat-btn" title="Clear conversation">
+          <span>↻</span> Clear chat
+        </button>
+      </div>
+
+      <div id="chat-messages" class="chat-messages" aria-live="polite">
+        <div class="welcome-screen" id="welcome-screen">
+          <div class="welcome-icon">✦</div>
+          <div class="eyebrow">LET'S FIGURE IT OUT</div>
+          <h2>What are we learning<br />today?</h2>
+          <p>
+            Ask me anything about your engineering subjects.
+            No question is too basic.
+          </p>
+
+          <div class="suggestion-grid">
+            <button class="suggestion" data-question="Explain Python loops with a simple example">
+              <span class="suggestion-icon purple">Py</span>
+              <span>
+                <strong>Python loops</strong>
+                <small>Explain with an example</small>
+              </span>
+              <span class="suggestion-arrow">↗</span>
+            </button>
+
+            <button class="suggestion" data-question="Explain pointers in C++ in simple words">
+              <span class="suggestion-icon blue">C++</span>
+              <span>
+                <strong>C++ pointers</strong>
+                <small>Make pointers easy</small>
+              </span>
+              <span class="suggestion-arrow">↗</span>
+            </button>
+
+            <button class="suggestion" data-question="Explain the OSI model layer by layer">
+              <span class="suggestion-icon orange">⌘</span>
+              <span>
+                <strong>OSI model</strong>
+                <small>Understand all 7 layers</small>
+              </span>
+              <span class="suggestion-arrow">↗</span>
+            </button>
+
+            <button class="suggestion" data-question="Explain recursion with a simple step-by-step example">
+              <span class="suggestion-icon green">✧</span>
+              <span>
+                <strong>Recursion</strong>
+                <small>Understand the basics</small>
+              </span>
+              <span class="suggestion-arrow">↗</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="chat-composer-wrap">
+        <form id="chat-form" class="chat-composer">
+          <textarea
+            id="chat-input"
+            rows="1"
+            maxlength="4000"
+            placeholder="Ask your doubt... (Enter to send)"
+            aria-label="Your question"
+          ></textarea>
+
+          <button type="submit" id="send-button" class="send-button" aria-label="Send message">
+            ↑
+          </button>
+        </form>
+
+        <p class="composer-note">
+          StudyBuddy can make mistakes. Verify important answers with your notes.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="chat-mobile-footer">
+    <a href="index.html">Home</a>
+    <a href="chat.html">Chatbot</a>
+    <a href="about.html">About</a>
+  </footer>
+</body>
+</html>

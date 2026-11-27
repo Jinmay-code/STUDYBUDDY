@@ -1,0 +1,13 @@
+
+{
+  "name": "studybuddy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "local": "vercel dev"
+  },
+  "devDependencies": {
+    "vercel": "^50.0.0"
+  }
+}
