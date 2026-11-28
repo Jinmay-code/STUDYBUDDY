@@ -59,4 +59,5 @@ My original prompts, improved prompts and what changed are in the [Prompt Log] (
 4. Open the localhost link it prints
 
 ## Team
-YOUR NAME, TEAMMATE 2, TEAMMATE 3
+Jinmay Jain
+25BCON2215
